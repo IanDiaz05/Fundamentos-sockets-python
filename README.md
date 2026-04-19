@@ -65,13 +65,6 @@ python client.py --protocolo udp --mensaje "Mensaje rápido vía UDP"
 2.  **Cliente:** `socket()` -> `sendto()`. Envía el datagrama directamente a la dirección destino.
 3.  **Timeout:** El cliente implementa un `settimeout(2.0)` para evitar quedar bloqueado si el datagrama de respuesta del servidor se pierde.
 
-## Captura de Evidencias
-
-Para la entrega académica, se recomienda adjuntar capturas de pantalla de la terminal mostrando:
-1.  La inicialización del servidor con el log de "escuchando".
-2.  La ejecución del cliente y la recepción del mensaje en el servidor.
-3.  La respuesta del servidor mostrada en la terminal del cliente.
-
 ---
 **Autores:**
 - Ian Diaz | 230301007
