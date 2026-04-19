@@ -34,8 +34,6 @@ class UDPClient:
         with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as s:
             s.sendto(message.encode('utf-8'), (self.host, self.port))
             
-            # Se configura un timeout para evitar bloqueos si el paquete se pierde
-            s.settimeout(2.0)
             try:
                 data, server = s.recvfrom(1024)
                 logging.info(f"Respuesta del servidor: {data.decode('utf-8')}")
